@@ -1,0 +1,197 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+ 
+}
+
+
+
+
+
+
+
+
+
+
+/*mes classes de largeur*/
+.w25 {
+    width: 25%;
+}
+
+.w33{
+    width: 33%;
+}
+    
+.w40{
+    width: 40%;
+}
+
+.w50{
+    width: 50%;
+}
+
+.w100{
+    width: 100%;
+}
+
+
+
+
+
+
+
+
+
+/*mon contenair*/
+.container{
+    max-width: 1000px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+
+
+
+
+
+
+
+
+/*mon boutonn*/
+.btn {
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #ec6f09;
+  background: linear-gradient(135deg,  #e9690e1b);
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 6px 15px rgba(245, 245, 247, 0.3);
+}
+
+
+
+
+
+.responsive {
+  /*Les images doivent d'adapter a leur parents*/
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  /* jouez sur ces proprietés pour recadrer / agrandir l'image */
+  object-position: center;
+}
+
+
+
+
+
+
+
+/*mes classes d'espacement et d'alignement*/
+.flex{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+
+.space-between {
+  justify-content: space-between;
+}
+
+.space-around {
+  justify-content: space-around;
+}
+
+.center {
+  justify-content: center;
+}
+.space-evenly{
+justify-content: space-evenly;
+}
+
+
+
+
+/*mes classes d'alignement d'objets*/
+
+
+/*aligné les items au centre*/
+.align-center {
+  align-items: center;
+}
+
+
+/*aligné les items au début*/
+.flex-start {
+  align-items: flex-start;
+}
+
+
+/*aligné les items a la fin*/
+.flex-end {
+  align-items: flex-end;
+}
+
+
+
+
+a {
+  text-decoration: none; /*Class pour enlever les surlignement des a*/
+  color: #000; /* noir */
+}
+
+
+/*class pour enlever les puces des li*/
+.list-style{
+    list-style: none;
+}
+
+
+
+
+.taille-img{
+    
+  width: 33%;
+  height: 33%;
+
+}
+
+
+
+
+p {
+  margin: 8px 0;
+}
+
+
+
+
+
+
+
+
+.text-color{
+    color: orange;
+}
+
+
+p {
+  font-size: 10px;
+}
+
+
+
+
+.card {
+   width: 100%;
+  
+  
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
